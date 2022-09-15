@@ -10,5 +10,3 @@ Welcome to the RealmsCord wiki!
 *(Temporary placeholder text)*
 
 
-
-(Page edit to test webhook)
